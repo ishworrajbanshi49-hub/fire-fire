@@ -3,40 +3,54 @@
 
 @theme {
   --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
-  --font-display: "Barlow Condensed", system-ui, sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, monospace;
-  --color-ember: #FF6B00;
-  --color-gold: #FFB800;
-  --color-esewa: #60BB46;
+  --font-serif: "Playfair Display", Georgia, serif;
 }
 
 @layer base {
   html {
     font-family: var(--font-sans);
     scroll-behavior: smooth;
+    background-color: #000000;
   }
 
   body {
-    background-color: #090B10;
-    color: #F1F5F9;
+    background-color: #000000;
+    color: #F8FAFC;
     overflow-x: hidden;
   }
 }
 
-::-webkit-scrollbar {
-  width: 8px;
-  height: 8px;
+.curtain-pleats-left {
+  background:
+    repeating-linear-gradient(
+      90deg,
+      #4a0912 0px,
+      #7c1120 22px,
+      #34050b 42px,
+      #8b1424 64px,
+      #42070f 84px
+    );
+  box-shadow: inset -28px 0 48px rgba(0, 0, 0, 0.7), 12px 0 36px rgba(0, 0, 0, 0.8);
 }
 
-::-webkit-scrollbar-track {
-  background: #090B10;
+.curtain-pleats-right {
+  background:
+    repeating-linear-gradient(
+      90deg,
+      #42070f 0px,
+      #8b1424 20px,
+      #34050b 42px,
+      #7c1120 62px,
+      #4a0912 84px
+    );
+  box-shadow: inset 28px 0 48px rgba(0, 0, 0, 0.7), -12px 0 36px rgba(0, 0, 0, 0.8);
 }
 
-::-webkit-scrollbar-thumb {
-  background: #273043;
-  border-radius: 4px;
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: #FF6B00;
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
 }

@@ -54,7 +54,7 @@ export class ErrorBoundary extends React.Component<ErrorBoundaryProps, ErrorBoun
               className="w-full py-2.5 px-4 rounded-xl bg-[#FF6B00] hover:bg-[#e55f00] text-slate-950 font-semibold text-sm flex items-center justify-center gap-2 transition-colors"
             >
               <RefreshCw className="w-4 h-4" />
-              Reload Storefront
+              Reload Page
             </button>
           </div>
         </div>
